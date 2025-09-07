@@ -1,7 +1,8 @@
 # Java Calculator
 
-Im practising into diffrent languages
-so i started learning java too
+## Im practising into diffrent programing languages so i started learning java too
+
+---
 
 ## Description:
 Its a simple Calculator
